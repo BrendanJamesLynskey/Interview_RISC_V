@@ -133,3 +133,4 @@ These repositories complement this interview preparation material:
 - [RISCV_SoC](https://github.com/BrendanJamesLynskey/RISCV_SoC) - Complete RISC-V System-on-Chip design
 - [RISCV_IOMMU](https://github.com/BrendanJamesLynskey/RISCV_IOMMU) - RISC-V IOMMU implementation
 - [RISCV_DMA](https://github.com/BrendanJamesLynskey/RISCV_DMA) - RISC-V DMA controller design
+- Worked example: the BRV32P core, a 5-stage RV32IMC pipeline with custom instructions, measured in its [design report](https://github.com/BrendanJamesLynskey/RISCV_RV32IMC_5stage/blob/main/doc/BRV32P_Design_Report.md)
